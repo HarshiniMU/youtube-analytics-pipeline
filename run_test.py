@@ -1,5 +1,6 @@
 from youtube_client import search_video_id, get_video_data, get_video_comments, get_sentiment_summary
 from csv_writer import save_to_csv
+from db_writer import save_to_db
 
 title = input("Enter a video title to search: ")
 
@@ -16,3 +17,4 @@ else:
 
     print(row)
     save_to_csv([row])
+    save_to_db([row])
